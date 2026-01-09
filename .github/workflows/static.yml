@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>FATEC São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(139,0,0,0.8), rgba(139,0,0,0.8)),
+                        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .section-title {
+            color: #8b0000;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #8b0000;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color:#8b0000;">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">FATEC SP</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#avaliacoes">Avaliações</a></li>
+                <li class="nav-item"><a class="nav-link" href="#localizacao">Localização</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+    <div class="container">
+        <h1>FATEC São Paulo</h1>
+        <p class="lead">Faculdade de Tecnologia de São Paulo</p>
+        <p>Excelência em educação superior pública e tecnológica</p>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="py-5">
+    <div class="container">
+        <h2 class="section-title text-center mb-4">Sobre a Instituição</h2>
+        <p class="text-center">
+            A FATEC São Paulo é referência no ensino superior tecnológico,
+            oferecendo cursos alinhados às demandas do mercado e da inovação.
+        </p>
+    </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes" class="bg-light py-5">
+    <div class="container text-center">
+        <h2 class="section-title mb-4">Avaliações</h2>
+        <h3 class="text-warning">
+            <i class="bi bi-star-fill"></i>
+            4,5 / 5
+        </h3>
+        <p>Baseado em 824 avaliações</p>
+    </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section id="localizacao" class="py-5">
+    <div class="container">
+        <h2 class="section-title text-center mb-4">Localização</h2>
+
+        <div class="row">
+            <div class="col-md-6">
+                <p><i class="bi bi-geo-alt-fill"></i> Av. Tiradentes, 615 - Bom Retiro</p>
+                <p><strong>CEP:</strong> 01101-010</p>
+                <p><strong>Plus Code:</strong> F9C9+43</p>
+            </div>
+
+            <div class="col-md-6">
+                <iframe
+                    class="w-100 rounded"
+                    height="250"
+                    src="https://www.google.com/maps?q=Av.%20Tiradentes,%20615%20-%20Bom%20Retiro,%20São%20Paulo&output=embed">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="bg-light py-5">
+    <div class="container text-center">
+        <h2 class="section-title mb-4">Contato</h2>
+        <p><i class="bi bi-telephone-fill"></i> (11) 3322-2200</p>
+        <p>
+            <i class="bi bi-globe"></i>
+            <a href="https://www.fatecsp.br" target="_blank">www.fatecsp.br</a>
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-3 text-center">
+    <p class="mb-0">&copy; 2026 - FATEC São Paulo</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
